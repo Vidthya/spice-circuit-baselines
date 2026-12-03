@@ -3,8 +3,7 @@
 **Question.** When an LLM agent sizes a small analog circuit by running simulations, does each
 iteration genuinely improve the design, or does it overfit to the conditions it was tested on?
 
-**Status: baselines only. No LLM agent has been run yet.** This repo is the yardstick the agent
-will be measured against.
+**Status: baselines only. No LLM agent has been run yet.** 
 
 ## Setup
 - Circuit: single NMOS common-source amplifier, simulated with ngspice (batch mode, level-1 MOSFET).
